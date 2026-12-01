@@ -4,8 +4,8 @@ export const salesData = {
   previousSales: 112800,
   totalOrders: 1280,
   previousOrders: 1160,
-  averageTicket: 97.27,
-  topCategory: 'Electrónica',
+  averageTicket: 20,
+  topCategory: 'Medcina',
 }
 
 // NUEVO: Datos de ventas agrupados por mes para el gráfico del dashboard.
@@ -20,9 +20,9 @@ export const monthlySales = [
 
 // NUEVO: Distribución de ventas por categoría para el gráfico circular.
 export const categorySales = [
-  { name: 'Electrónica', value: 48500, color: '#3b82f6' },
-  { name: 'Accesorios', value: 32000, color: '#60a5fa' },
-  { name: 'Hogar', value: 26000, color: '#93c5fd' },
+  { name: 'Medicina', value: 48500, color: '#3b82f6' },
+  { name: 'Colegios', value: 32000, color: '#60a5fa' },
+  { name: 'Electronica', value: 26000, color: '#93c5fd' },
   { name: 'Otros', value: 18000, color: '#bfdbfe' },
 ]
 

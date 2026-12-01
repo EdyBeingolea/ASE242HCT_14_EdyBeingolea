@@ -40,8 +40,8 @@ export default function DashboardPage() {
       <section className="flex flex-wrap items-end justify-between gap-4">
         <div>
           <div className="eyebrow">RESUMEN GENERAL</div>
-          <h1 className="page-title">¡Hola! Aquí está tu tienda.</h1>
-          <p className="page-subtitle">Una vista rápida del rendimiento comercial de tu negocio.</p>
+          <h1 className="page-title">¡Hola! Aquí está tu sistema de gestion.</h1>
+          <p className="page-subtitle">Una vista rápida del rendimiento de gestion de vacantes.</p>
         </div>
         <div className="text-xs text-slate-500 bg-white border border-slate-200 rounded-lg px-3 py-2">
           Periodo: enero – junio 2026
@@ -50,10 +50,10 @@ export default function DashboardPage() {
 
       {/* NUEVO: Tarjetas con los principales indicadores de ventas y pedidos. */}
       <section className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
-        <KpiCard label="Ventas totales" value={formatCompactCurrency(salesData.totalSales)} detail="vs. periodo anterior" icon={Wallet} trend="+10.4%" />
-        <KpiCard label="Pedidos recibidos" value={salesData.totalOrders.toLocaleString('es-PE')} detail="vs. periodo anterior" icon={ShoppingBag} trend="+10.3%" />
-        <KpiCard label="Ticket promedio" value={formatCurrency(salesData.averageTicket)} detail="por pedido" icon={ReceiptText} trend="+4.8%" />
-        <KpiCard label="Categoría principal" value={salesData.topCategory} detail="mayores ingresos" icon={ChartNoAxesCombined} trend="+8.2%" />
+        <KpiCard label="Cantidades de estudiantes postulados" value={salesData.totalSales}  icon={ArrowUpRight}  />
+        <KpiCard label="Cantidad de vacantes" value={salesData.totalOrders.toLocaleString('es-PE')}  icon={ArrowUpRight}  />
+        <KpiCard label="Cantidad de escuelas" value={salesData.averageTicket}  icon={ArrowUpRight} />
+        <KpiCard label="Mayor participacion de ingresos de solicitud" value={salesData.topCategory} icon={ArrowUpRight}  />
       </section>
 
       <section className="grid grid-cols-1 xl:grid-cols-3 gap-5">
@@ -61,8 +61,7 @@ export default function DashboardPage() {
         <article className="panel xl:col-span-2">
           <div className="flex flex-wrap items-start justify-between gap-3 mb-6">
             <div>
-              <h2 className="panel-title">Evolución de ventas</h2>
-              <p className="panel-subtitle">Ingresos mensuales en soles (S/)</p>
+              <h2 className="panel-title">Evolución de Solicitudes de ingreso</h2>
             </div>
             <div className="text-xs font-bold text-blue-700 bg-blue-50 px-3 py-2 rounded-lg">2026</div>
           </div>
@@ -88,8 +87,7 @@ export default function DashboardPage() {
 
         {/* NUEVO: Gráfico circular para comparar las categorías de venta. */}
         <article className="panel">
-          <h2 className="panel-title">Ventas por categoría</h2>
-          <p className="panel-subtitle">Distribución de ingresos</p>
+          <h2 className="panel-title">Escuelas por categoría</h2>
           <div className="h-52 mt-3">
             <ResponsiveContainer width="100%" height="100%">
               <PieChart>
@@ -115,29 +113,7 @@ export default function DashboardPage() {
       </section>
 
       {/* NUEVO: Tabla de los cinco pedidos más recientes. */}
-      <section className="panel">
-        <div className="flex flex-wrap items-center justify-between gap-3 mb-5">
-          <div>
-            <h2 className="panel-title">Pedidos recientes</h2>
-            <p className="panel-subtitle">Últimas transacciones de ejemplo</p>
-          </div>
-          <a href="/reportes" className="text-xs font-bold text-blue-600 hover:text-blue-800">Ver todos los reportes →</a>
-        </div>
-        <div className="table-wrap">
-          <table className="data-table">
-            <thead><tr><th>Pedido</th><th>Cliente</th><th>Producto</th><th>Fecha</th><th>Importe</th><th>Estado</th></tr></thead>
-            <tbody>
-              {orders.slice(0, 5).map((order) => (
-                <tr key={order.id}>
-                  <td>{order.id}</td><td>{order.customer}</td><td>{order.product}</td>
-                  <td>{order.date}</td><td>{formatCurrency(order.amount)}</td>
-                  <td><StatusPill status={order.status} /></td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      </section>
+      
     </div>
   )
 }

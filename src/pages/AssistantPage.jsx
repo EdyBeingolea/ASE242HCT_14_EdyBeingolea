@@ -14,7 +14,7 @@ const suggestions = [
 // NUEVO: Mensaje inicial del asistente.
 const initialMessage = {
   role: 'assistant',
-  content: '¡Hola! Soy el asistente de Tienda Analytics. Puedo ayudarte a explorar los indicadores de ventas y explicarte la arquitectura de la plataforma. Por ahora trabajo con datos de demostración.',
+  content: '¡Hola! Soy el asistente de Vallegrande gestion. Puedo ayudarte a explorar los indicadores de ventas y explicarte la arquitectura de la plataforma. Por ahora trabajo con datos de demostración.',
 }
 
 export default function AssistantPage() {

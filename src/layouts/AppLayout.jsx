@@ -4,14 +4,10 @@ import { Activity, Bot, ChartNoAxesCombined, LayoutDashboard, Sparkles } from 'l
 
 const navigation = [
   { to: '/', label: 'Dashboard', icon: LayoutDashboard, end: true },
-  { to: '/reportes', label: 'Reportes', icon: ChartNoAxesCombined },
-  { to: '/asistente', label: 'Asistente IA', icon: Bot },
 ]
 
 const titles = {
   '/': 'Dashboard',
-  '/reportes': 'Reportes',
-  '/asistente': 'Asistente IA',
 }
 
 export default function AppLayout() {
@@ -24,8 +20,8 @@ export default function AppLayout() {
         <div className="brand">
           <div className="brand-mark">T</div>
           <div className="brand-text">
-            <div className="brand-name">Tienda Analytics</div>
-            <div className="brand-caption">DATA INTELLIGENCE</div>
+            <div className="brand-name">Vallegrande</div>
+            <div className="brand-caption">Sitema de gestion</div>
           </div>
         </div>
 
@@ -78,7 +74,7 @@ export default function AppLayout() {
         <main className="page-content">
           <Outlet />
           <footer className="text-center text-xs text-slate-400 mt-9">
-            Tienda Analytics · Prototipo frontend · Datos simulados
+            Vallegrande gestion · Prototipo frontend · Datos simulados
           </footer>
         </main>
       </div>
