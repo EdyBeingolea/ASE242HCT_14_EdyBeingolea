@@ -10,12 +10,12 @@ export const salesData = {
 
 // NUEVO: Datos de ventas agrupados por mes para el gráfico del dashboard.
 export const monthlySales = [
-  { month: 'Ene', sales: 18200, orders: 180 },
-  { month: 'Feb', sales: 21500, orders: 205 },
-  { month: 'Mar', sales: 19800, orders: 194 },
-  { month: 'Abr', sales: 26400, orders: 256 },
-  { month: 'May', sales: 22100, orders: 218 },
-  { month: 'Jun', sales: 16600, orders: 227 },
+  { month: 'Ene', sales: 1000, orders: 180 },
+  { month: 'Feb', sales: 1500, orders: 205 },
+  { month: 'Mar', sales: 2050, orders: 194 },
+  { month: 'Abr', sales: 5000, orders: 256 },
+  { month: 'May', sales: 5100, orders: 218 },
+  { month: 'Jun', sales: 6000, orders: 227 },
 ]
 
 // NUEVO: Distribución de ventas por categoría para el gráfico circular.

@@ -77,8 +77,8 @@ export default function DashboardPage() {
                 <CartesianGrid stroke="#edf2f7" strokeDasharray="4 4" vertical={false} />
                 <XAxis dataKey="month" axisLine={false} tickLine={false} tick={{ fill: '#91a0b4', fontSize: 11 }} dy={10} />
                 <YAxis axisLine={false} tickLine={false} tick={{ fill: '#91a0b4', fontSize: 10 }} tickFormatter={(v) => `${v / 1000}k`} width={38} />
-                <Tooltip formatter={(value) => formatCurrency(Number(value))} contentStyle={{ borderRadius: 12, border: '1px solid #e5edf6', fontSize: 12 }} />
-                <Area type="monotone" dataKey="sales" name="Ventas" stroke="#3478f6" strokeWidth={3} fill="url(#salesFill)" />
+                <Tooltip formatter={(value) => Number(value)} contentStyle={{ borderRadius: 12, border: '1px solid #e5edf6', fontSize: 12 }} />
+                <Area type="monotone" dataKey="sales" name="solicitudes" stroke="#3478f6" strokeWidth={3} fill="url(#salesFill)" />
               </AreaChart>
             </ResponsiveContainer>
           </div>
@@ -105,7 +105,6 @@ export default function DashboardPage() {
                   <span className="w-2.5 h-2.5 rounded-full" style={{ background: item.color }} />
                   {item.name}
                 </div>
-                <span className="font-bold text-slate-700">{formatCompactCurrency(item.value)}</span>
               </div>
             ))}
           </div>
